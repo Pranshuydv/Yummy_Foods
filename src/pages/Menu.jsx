@@ -1,5 +1,5 @@
 import React, { useState, useContext } from "react";
-import { foodData } from "../data/foodData";
+import { foodData } from "../context/Data/FoodData.js";
 import { CartContext } from "../context/CartContext";
 import toast from "react-hot-toast";
 
